@@ -1,0 +1,29 @@
+{
+    "version": "1.0.0",
+    "description": "Terminal UI to plan and book a focus day",
+    "homepage": "https://github.com/Tyler-Arciniaga/OSPSD-Team-4/tree/main/product/tui",
+    "license": "Unknown",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Tyler-Arciniaga/OSPSD-Team-4/releases/download/focus-day-v1.0.0/focus-day-windows-x64.exe",
+            "hash": "6d48bf98b3a51e9ead79d1062113caf0b443b590e858d2762fcd2fe664ea1eb9"
+        }
+    },
+    "bin": [
+        [
+            "focus-day-windows-x64.exe",
+            "focus-day"
+        ]
+    ],
+    "checkver": {
+        "url": "https://github.com/Tyler-Arciniaga/OSPSD-Team-4/releases",
+        "regex": "focus-day-v([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Tyler-Arciniaga/OSPSD-Team-4/releases/download/focus-day-v$version/focus-day-windows-x64.exe"
+            }
+        }
+    }
+}
